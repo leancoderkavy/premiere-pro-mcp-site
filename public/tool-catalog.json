@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "evidenceScope": "published_npm_package",
-  "packageVersion": "1.31.0",
-  "sourcePath": "docs/supported-actions.md in premiere-pro-mcp@1.31.0",
-  "sourceSha256": "d94e2f05d128b1aa7c73e662100b81a483387a2a4a1b1ed7ff3e23537b2bb227",
+  "packageVersion": "1.32.0",
+  "sourcePath": "docs/supported-actions.md in premiere-pro-mcp@1.32.0",
+  "sourceSha256": "d2761938a44aca6fdaa6a790b5777a763073cc67651c9201dd006f64a6f7166e",
   "hostVerification": "not_established_by_catalogs",
   "counts": {
     "default": 451,
@@ -87,7 +87,7 @@
       "name": "add_title",
       "surface": "default",
       "modes": "align: left, center, right",
-      "description": "Add an on-screen title from plain text using a stock Essential Graphics template that ships with Premiere (default: Basic Title). Pass text for one line, or lines to fill the template's text fields in order (for example a lower third's name and role). Premiere-built templates (kind 'premiere') get the text baked into a verified copy before import, because Premiere exposes no writable text for them (textVerification 'template_verified'; confirm the render with export_frame). The baked copy path is returned as templateFile and saved under the application support premiere-pro-mcp/titles folder (macOS: ~/Library/Application Support/premiere-pro-mcp/titles). The cache keeps the newest 50 baked copies by modification time; export or copy templates elsewhere if a project needs older copies retained. After Effects-built templates (kind 'after_effects') are imported and their text fields written by position and read back from Premiere (textVerification 'verified', 'mismatch', 'missing_property', or 'committed_unverified'). The graphic is trimmed to duration_seconds and its length read back. Optional styling: font_family (PostScript name) and font_size write every text run of each AE text control when the template allows font editing (Premiere 26 fontEditValue/fontSizeEditValue runs, or legacy fontName/fontSize keys); fill_color requires one exposed Fill Color control; position moves the whole graphic through intrinsic normalized Motion Position. Each requested field has styleChecks readback. Premiere-authored font/fill styling and align are refused before import: no reliable writable/readable CEP 26.5.2 contract is established. Tracking is unsupported. Font readback confirms the stored name, not installation or rendered glyphs. Use list_stock_titles to see templates, their kind, and how many lines each takes."
+      "description": "Add an on-screen title from plain text using a stock Essential Graphics template that ships with Premiere (default: Basic Title). Pass text for one line, or lines to fill the template's text fields in order (for example a lower third's name and role). Premiere-built templates (kind 'premiere') get the text baked into a verified copy before import, because Premiere exposes no writable text for them (textVerification 'template_verified'; confirm the render with export_frame). The baked copy path is returned as templateFile and saved under the application support premiere-pro-mcp/titles folder (macOS: ~/Library/Application Support/premiere-pro-mcp/titles). The cache keeps the newest 50 baked copies by modification time; export or copy templates elsewhere if a project needs older copies retained. After Effects-built templates (kind 'after_effects') are imported and their text fields written by position and read back from Premiere (textVerification 'verified', 'mismatch', 'missing_property', or 'committed_unverified'). The graphic is trimmed to duration_seconds and its length read back. Optional styling: font_family (PostScript name) and font_size write every text run of each AE text control when the template allows font editing (Premiere 26 fontEditValue/fontSizeEditValue runs, or legacy fontName/fontSize keys); fill_color requires one exposed Fill Color control; position moves the whole graphic through intrinsic normalized Motion Position. Each requested field has styleChecks readback. Premiere-authored font/fill styling and align are refused before import: no reliable writable/readable CEP 26.5.2 contract is established. Tracking is unsupported. Font readback confirms the stored name, not installation or rendered glyphs. Use list_stock_titles to see templates, their kind, and how many lines each takes. The result reports every template text field in textFields and the ones left at the template's default text in untouchedFields, with a warning when any remain. Pass fields (label to text) instead of text/lines to change only named fields; each label must name exactly one field or the call is refused before any change. For named fields on an After Effects-built title, the live control labels and count are checked against the template and nothing is written if they differ (textVerification 'missing_property', with the title already imported at its default text)."
     },
     {
       "name": "add_to_render_queue",
@@ -2031,7 +2031,7 @@
       "name": "move_clip",
       "surface": "default",
       "modes": "Single operation",
-      "description": "Refuses attached transitions or unreadable transition collections before structural edits; inspect transitionsAffected and use remove_transition first. EXPERIMENTAL (undocumented QE DOM for track changes): Move a clip to a new position on the timeline; optional track moves use Premiere's QE API and may not work on every version."
+      "description": "Move a clip in time, including its linked partners by default. A linked move applies one frame-snapped displacement and verifies each member's timeline and source ranges. Refuses occupied destinations and affected or unreadable transitions. Optional track changes require a proven unlinked clip and use the experimental QE DOM."
     },
     {
       "name": "move_clip_to_track",

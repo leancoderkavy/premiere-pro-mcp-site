@@ -1,5 +1,5 @@
 {
-  "version": "1.31.0",
+  "version": "1.32.0",
   "coreTools": 453,
   "defaultProfileTools": 451,
   "uxpAdditionalTools": 98,
@@ -9,14 +9,14 @@
   "guidedWorkflows": 29,
   "premiereVersions": "2020–2026",
   "uxpMinimumVersion": "25.6.0",
-  "releaseDate": "2026-11-19",
+  "releaseDate": "2026-12-01",
   "nodeVersion": "20.19",
   "provenance": {
-    "tag": "v1.31.0",
-    "commit": "cc8e3fdfd880429063d56b9ebb7177335ccc847b",
-    "tarball": "https://registry.npmjs.org/premiere-pro-mcp/-/premiere-pro-mcp-1.31.0.tgz",
-    "integrity": "sha512-jlEwA+v5kRpxykfE0VYTqSITnXJjD4AnzUmG2y8WTTxZTdcg8NX+GQIPkn7+HPR1qMJve2253x9lYYic55/nmA==",
-    "verifiedAt": "2026-11-19",
+    "tag": "v1.32.0",
+    "commit": "aca1d347fb152bd18f3f4139a2d44b36c31e6c87",
+    "tarball": "https://registry.npmjs.org/premiere-pro-mcp/-/premiere-pro-mcp-1.32.0.tgz",
+    "integrity": "sha512-6kmObGEDrMOUq45wTefb2zwMFQPk3jYVwYpUNyWQQ6hrUI39o7t+WroGh8or+ndgQ0uYU8TcwsCKehEnLlTINA==",
+    "verifiedAt": "2026-12-01",
     "evidence": "Downloaded npm tarball public-product-manifest and supported-actions catalog, integrity verified; not a licensed-host test."
   }
 }
