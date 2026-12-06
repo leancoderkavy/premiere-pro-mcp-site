@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "evidenceScope": "published_npm_package",
-  "packageVersion": "1.32.0",
-  "sourcePath": "docs/supported-actions.md in premiere-pro-mcp@1.32.0",
+  "packageVersion": "1.33.0",
+  "sourcePath": "docs/supported-actions.md in premiere-pro-mcp@1.33.0",
   "sourceSha256": "d2761938a44aca6fdaa6a790b5777a763073cc67651c9201dd006f64a6f7166e",
   "hostVerification": "not_established_by_catalogs",
   "counts": {
