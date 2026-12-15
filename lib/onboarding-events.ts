@@ -26,7 +26,7 @@ export function analyticsPath(pathname: string): string {
   return ["/", "/docs", "/docs/troubleshooting", "/workflows", "/changelog",
     "/what-is-premiere-pro-mcp", "/how-premiere-pro-mcp-works", "/privacy",
     "/facts", "/blog", "/tools", "/project-intake",
-    "/premiere-pro-collaboration-workflow", "/demo", "/compare"].includes(path)
+    "/premiere-pro-collaboration-workflow", "/demo", "/compare", "/support"].includes(path)
     ? path : "/other"
 }
 

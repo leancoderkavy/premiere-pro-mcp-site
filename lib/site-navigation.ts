@@ -33,6 +33,7 @@ export const siteNavigation = [
       { label: "Guides", href: "/blog/", description: "Explore assistant setup and editing guides." },
       { label: "Product facts", href: "/facts/", description: "Check versions, compatibility, and sources." },
       { label: "Changelog", href: "/changelog/", description: "Follow releases and improvements." },
+      { label: "Sponsor & teams", href: "/support/", description: "Support open-source work or scope a team workflow rollout." },
     ],
   },
 ] as const
