@@ -29,15 +29,25 @@ export function FinalCtaSection() {
               </li>
             </ol>
           </div>
-          <TrackedLink
-            href="#install"
-            trackingLocation="final_cta"
-            trackingDestination="safe_connection_check"
-            className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-violet-200 px-6 text-sm font-semibold text-black transition-colors hover:bg-white"
-          >
-            Choose your assistant
-            <ArrowRight className="h-4 w-4" />
-          </TrackedLink>
+          <div className="flex flex-wrap items-center gap-3">
+            <TrackedLink
+              href="#install"
+              trackingLocation="final_cta"
+              trackingDestination="safe_connection_check"
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-violet-200 px-6 text-sm font-semibold text-black transition-colors hover:bg-white"
+            >
+              Choose your assistant
+              <ArrowRight className="h-4 w-4" />
+            </TrackedLink>
+            <TrackedLink
+              href="/support/"
+              trackingLocation="final_cta"
+              trackingDestination="support_and_teams"
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md border border-zinc-700 px-5 text-sm font-semibold text-zinc-200 transition-colors hover:border-zinc-400 hover:text-white"
+            >
+              Sponsor or team rollout
+            </TrackedLink>
+          </div>
         </div>
         <div className="flex flex-col gap-3 pt-6 text-sm text-zinc-400 sm:flex-row sm:items-center sm:gap-8">
           <span className="inline-flex items-center gap-2">

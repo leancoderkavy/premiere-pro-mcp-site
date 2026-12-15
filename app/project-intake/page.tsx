@@ -155,7 +155,7 @@ export default function ProjectIntakePage() {
               <li>Assign each exception to a human owner. Decide whether to stop, investigate, or separately approve a specific change.</li>
               <li>Keep the reviewed template and findings with that project version so the next handoff can explain what was checked.</li>
             </ol>
-            <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2"><Link href="/blog/claude-desktop-premiere-pro-mcp-setup/" className="inline-flex min-h-11 items-center text-site-accent underline underline-offset-4 hover:text-site-text">Connect Claude before your review</Link><Link href="/premiere-pro-collaboration-workflow/" className="inline-flex min-h-11 items-center text-site-accent underline underline-offset-4 hover:text-site-text">Choose the collaboration context</Link></div>
+            <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2"><Link href="/blog/claude-desktop-premiere-pro-mcp-setup/" className="inline-flex min-h-11 items-center text-site-accent underline underline-offset-4 hover:text-site-text">Connect Claude before your review</Link><Link href="/premiere-pro-collaboration-workflow/" className="inline-flex min-h-11 items-center text-site-accent underline underline-offset-4 hover:text-site-text">Choose the collaboration context</Link><Link href="/support/" className="inline-flex min-h-11 items-center text-site-accent underline underline-offset-4 hover:text-site-text">Scope a facility rollout</Link></div>
           </div>
         </section>
         <section className="px-5 py-14 sm:py-20" aria-labelledby="workflow-heading">
